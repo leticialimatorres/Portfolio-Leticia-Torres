@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Letícia Torres — UX &amp; Product Designer</title>
+  <meta
+    name="description"
+    content="Portfólio de Letícia Torres — UX Designer e Product Designer com 5 anos de experiência em pesquisa, interface de usuário, Design System e Service Blueprint."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <!-- ======================== NAVBAR ======================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Início — Letícia Torres">
+        <span class="brand-mark" aria-hidden="true">LT</span>
+        <span class="brand-name">Letícia Torres</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="#projetos" class="nav-link">Projetos</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+    </div>
+
+    <nav class="nav-mobile" id="mobile-menu" aria-label="Navegação mobile" hidden>
+      <div class="container nav-mobile-inner">
+        <a href="#projetos" class="nav-mobile-link">Projetos</a>
+        <a href="#sobre" class="nav-mobile-link">Sobre</a>
+        <a href="#contato" class="nav-mobile-link">Contato</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ======================== HERO ======================== -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>UX Designer &amp; Product Designer • 5 anos de experiência</span>
+        </div>
+
+        <h1 class="hero-title">
+          Design de produtos digitais orientado por pesquisa, psicologia e impacto mensurável.
+        </h1>
+
+        <p class="hero-subtitle">
+          Atuo da descoberta à entrega — conduzindo testes de usabilidade, Service Blueprints e Design Systems para reduzir atrito, acelerar times de engenharia e elevar a conversão.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projetos" class="btn btn-primary">
+            Ver Projetos
+            <span aria-hidden="true">↓</span>
+          </a>
+          <a href="#contato" class="btn btn-secondary">Entrar em Contato</a>
+        </div>
+
+        <div class="hero-metrics" aria-label="Resumo de qualificações">
+          <div class="metric-item">
+            <span class="metric-label">Experiência</span>
+            <span class="metric-value">5 anos em Produto &amp; Pesquisa</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Segmentos</span>
+            <span class="metric-value">Edtech, Healthtech, Construção &amp; Tech</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Stack Principal</span>
+            <span class="metric-value">Figma, Maze, PostHog, Hotjar</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Formação</span>
+            <span class="metric-value">Mestranda em Tecnologias Educacionais (UFC)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PROJETOS ======================== -->
+    <section id="projetos" class="section section-projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">01 / Portfólio</span>
+            <h2 class="section-title">Projetos Selecionados</h2>
+          </div>
+          <p class="section-description">
+            Clique em qualquer projeto para abrir o estudo de caso completo com capa, introdução e blocos de imagem e texto.
+          </p>
+        </div>
+
+        <!-- Filtros por tag de foco -->
+        <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filtrar projetos por foco">
+          <!-- Renderizado via app.js -->
+        </div>
+
+        <!-- Grid de cards -->
+        <div class="projects-grid" id="projects-grid">
+          <!-- Renderizado via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== SOBRE ======================== -->
+    <section id="sobre" class="section section-about">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">02 / Trajetória</span>
+            <h2 class="section-title">Sobre Mim</h2>
+          </div>
+          <p class="section-description">
+            Especialista em design de interface, pesquisa qualitativa/quantitativa e blueprint de serviços.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Coluna Esquerda: Bio + Formação -->
+          <div class="about-col">
+            <div class="about-card">
+              <h3 class="about-heading">Resumo Profissional</h3>
+              <p class="about-text">
+                Sou UX e Product Designer com 5 anos de experiência em interface de usuário, pesquisa e design de serviços na área de inovação. Já atuei em segmentos como Educação e IA, Saúde, Construção Civil e Testes Automatizados.
+              </p>
+              <p class="about-text">
+                Trabalho conectando descoberta, prototipagem e métricas (Maze, Hotjar, PostHog) para identificar gargalos reais e entregar produtos de alta performance centrados no ser humano.
+              </p>
+            </div>
+
+            <div class="about-card">
+              <h3 class="about-heading">Formação &amp; Certificações</h3>
+              <ul class="edu-list">
+                <li class="edu-item">
+                  <span class="edu-period">09/2025 — 09/2027</span>
+                  <strong class="edu-title">Mestrado em Tecnologias Educacionais</strong>
+                  <span class="edu-org">Universidade Federal do Ceará (UFC)</span>
+                </li>
+                <li class="edu-item">
+                  <span class="edu-period">10/2020 — 03/2025</span>
+                  <strong class="edu-title">Bacharelado em Sistemas e Mídias Digitais</strong>
+                  <span class="edu-org">Universidade Federal do Ceará (UFC)</span>
+                  <span class="edu-note">TCC: Walcyr — Guia de Interface Smartphone para Idosos</span>
+                </li>
+                <li class="edu-item">
+                  <span class="edu-period">04/2024</span>
+                  <strong class="edu-title">Foundations of User Experience (UX) Design</strong>
+                  <span class="edu-org">Google</span>
+                </li>
+              </ul>
+
+              <div class="languages-row">
+                <span class="lang-badge">Português: Nativo</span>
+                <span class="lang-badge">Inglês: C1 Advanced</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coluna Direita: Experiência + Skills -->
+          <div class="about-col">
+            <div class="about-card">
+              <h3 class="about-heading">Experiência Profissional</h3>
+              <div class="timeline">
+                <article class="timeline-item">
+                  <div class="timeline-meta">
+                    <span class="timeline-company">Woolly</span>
+                    <span class="timeline-period">09/2025 — Atual</span>
+                  </div>
+                  <p class="timeline-role">Educação e IA • Product &amp; UX Designer</p>
+                  <p class="timeline-desc">
+                    Solução de IA baseada no método socrático e taxonomia de Bloom. Pesquisa com público-alvo, prototipagem com apoio de IA, gamificação e testes de usabilidade com Figma, Claude Design e PostHog.
+                  </p>
+                </article>
+
+                <article class="timeline-item">
+                  <div class="timeline-meta">
+                    <span class="timeline-company">Instituto Atlântico</span>
+                    <span class="timeline-period">09/2022 — 09/2025</span>
+                  </div>
+                  <p class="timeline-role">Instituto de Ciência e Tecnologia • UX Designer (Remoto)</p>
+                  <p class="timeline-desc">
+                    Testes de usabilidade e A/B no Maze (60% de diferença em sucesso), avaliação heurística em plataforma de patologia (+55% de usabilidade em 5 fluxos), workshops de ideação e Service Blueprint.
+                  </p>
+                </article>
+
+                <article class="timeline-item">
+                  <div class="timeline-meta">
+                    <span class="timeline-company">Agilean</span>
+                    <span class="timeline-period">12/2021 — 09/2022</span>
+                  </div>
+                  <p class="timeline-role">Qualidade na Construção Civil • UX/UI Designer</p>
+                  <p class="timeline-desc">
+                    Pesquisa de campo que fundamentou a criação de Light &amp; Dark Mode e desenvolvimento de Design System (Figma + Material Design), acelerando entregas de prototipagem em 15%.
+                  </p>
+                </article>
+              </div>
+            </div>
+
+            <div class="about-card">
+              <h3 class="about-heading">Competências &amp; Ferramentas</h3>
+              <div class="skills-tags">
+                <span>Figma</span>
+                <span>Maze Design</span>
+                <span>Service Blueprint</span>
+                <span>Pesquisa Qualitativa</span>
+                <span>Pesquisa Quantitativa</span>
+                <span>Teste de Usabilidade</span>
+                <span>Style Guide</span>
+                <span>Jornada do Usuário</span>
+                <span>Marvel App</span>
+                <span>Design System</span>
+                <span>Cocriação</span>
+                <span>Claude Design</span>
+                <span>PostHog &amp; Hotjar</span>
+                <span>UX Writing</span>
+                <span>HTML, CSS &amp; JavaScript</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== CONTATO ======================== -->
+    <section id="contato" class="section section-contact">
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-main">
+            <span class="section-kicker kicker-light">03 / Contato</span>
+            <h2 class="contact-title">Vamos conversar sobre o seu próximo produto?</h2>
+            <p class="contact-subtitle">
+              Disponível para oportunidades como UX Designer / Product Designer (Remoto ou Híbrido — Fortaleza, CE).
+            </p>
+          </div>
+
+          <div class="contact-links">
+            <div class="contact-row">
+              <span class="contact-label">E-mail</span>
+              <div class="contact-value-group">
+                <a href="mailto:lee.lima2000@outlook.com" class="contact-link">
+                  lee.lima2000@outlook.com
+                </a>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  id="copy-email-btn"
+                  data-copy="lee.lima2000@outlook.com"
+                >
+                  Copiar
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">LinkedIn</span>
+              <a
+                href="https://www.linkedin.com/in/let%C3%ADcialimatorres"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-link"
+              >
+                linkedin.com/in/letícialimatorres ↗
+              </a>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">Telefone / WhatsApp</span>
+              <a href="tel:+5585988696850" class="contact-link">
+                +55 (85) 98869-6850
+              </a>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">Localização</span>
+              <span class="contact-static">Fortaleza, Ceará — Brasil</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Letícia Torres. Portfólio UX/UI &amp; Product Design.</p>
+      <a href="#top" class="footer-top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="projects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

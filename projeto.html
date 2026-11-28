@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estudo de Caso — Letícia Torres</title>
+  <meta
+    name="description"
+    content="Estudo de caso de UX/UI & Product Design — Portfólio de Letícia Torres."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <!-- ======================== NAVBAR ======================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html#top" class="brand" aria-label="Início — Letícia Torres">
+        <span class="brand-mark" aria-hidden="true">LT</span>
+        <span class="brand-name">Letícia Torres</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="index.html#projetos" class="nav-link">Projetos</a>
+        <a href="index.html#sobre" class="nav-link">Sobre</a>
+        <a href="index.html#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+    </div>
+
+    <nav class="nav-mobile" id="mobile-menu" aria-label="Navegação mobile" hidden>
+      <div class="container nav-mobile-inner">
+        <a href="index.html#projetos" class="nav-mobile-link">Projetos</a>
+        <a href="index.html#sobre" class="nav-mobile-link">Sobre</a>
+        <a href="index.html#contato" class="nav-mobile-link">Contato</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ======================== CONTEÚDO DO ESTUDO DE CASO ======================== -->
+  <main class="case-page">
+    <div class="container case-container">
+      <div class="case-breadcrumb">
+        <a href="index.html#projetos" class="back-link">
+          <span aria-hidden="true">←</span> Voltar para Projetos
+        </a>
+        <div class="case-breadcrumb-meta">
+          <span class="modal-number" id="case-number">01</span>
+          <div class="modal-tags" id="case-tags"></div>
+        </div>
+      </div>
+
+      <article class="case-article" id="case-article">
+        <!-- Renderizado dinamicamente via app.js -->
+      </article>
+
+      <nav class="case-pagination" aria-label="Navegação entre projetos">
+        <a href="#" class="btn btn-secondary" id="case-prev">← Projeto Anterior</a>
+        <a href="#" class="btn btn-secondary" id="case-next">Próximo Projeto →</a>
+      </nav>
+    </div>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Letícia Torres. Portfólio UX/UI &amp; Product Design.</p>
+      <a href="#top" class="footer-top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="projects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
