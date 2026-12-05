@@ -364,5 +364,238 @@ const PROJECTS = [
         caption: "Telas finais em alta fidelidade do fluxo de Criar Anamnese e tela inicial com Ranking."
       }
     ]
+  },
+  {
+    id: "dados-pesquisa-posthog",
+    number: "03",
+    title: "Decisões baseadas em dados: pesquisa qualitativa e posthog",
+    summary:
+      "Cruzamento de métricas de comportamento no PostHog (193 sessões de 58 estudantes) com 10 entrevistas presenciais para diagnosticar o drop-off após a 1ª sessão e calibrar a experiência conversacional.",
+    focusTags: ["Pesquisa", "UX/UI"],
+    areaTags: ["Edtech", "IA"],
+    year: "2026",
+    role: "UX Researcher & Product Designer",
+    cover: null,
+    coverHtml: `
+      <div class="dv-cover" aria-hidden="true">
+        <div class="dv-cover-grid-bg"></div>
+        <div class="dv-cover-top">
+          <span class="dv-cover-pill">
+            <span class="dv-neon-dot"></span>
+            POSTHOG + QUALI
+          </span>
+          <span class="dv-cover-meta">193 sessões · 10 entrevistas</span>
+        </div>
+        <div class="dv-cover-center">
+          <div>
+            <h4 class="dv-cover-title">
+              Cruzando <span class="dv-cover-highlight">dados</span> e escuta real
+            </h4>
+            <p class="dv-cover-sub">Raveno.AI · Escola A vs. Escola B (2 sedes)</p>
+          </div>
+          <div class="dv-cover-bars">
+            <div class="dv-cover-bar is-neon" style="height: 82%;"></div>
+            <div class="dv-cover-bar" style="height: 98%;"></div>
+            <div class="dv-cover-bar is-neon" style="height: 44%;"></div>
+            <div class="dv-cover-bar" style="height: 28%;"></div>
+            <div class="dv-cover-bar is-neon" style="height: 64%;"></div>
+            <div class="dv-cover-bar" style="height: 20%;"></div>
+          </div>
+        </div>
+      </div>
+    `,
+    coverCaption: "Estudo misto (PostHog + Pesquisa Qualitativa) — nome fictício Raveno.AI adotado por confidencialidade.",
+    intro: {
+      overview:
+        "Com o uso massivo de IAs generativas para pegar respostas prontas, estudantes tendem a delegar o raciocínio em vez de praticar ativamente, gerando queda de retenção e atrofia cognitiva a longo prazo. Para preservar a confidencialidade do produto real analisado neste piloto, utilizo o nome fictício Raveno.AI e identifico as instituições participantes como Escola A e Escola B (esta última com 2 sedes).",
+      challenge:
+        "Ao acompanhar os dados no PostHog durante o piloto com turmas olímpicas do 8º ano do Ensino Fundamental, observei uma queda acentuada de uso (drop-off) logo após a primeira sessão com o tutor — levantando a hipótese de que o atrito estava na própria experiência da conversa.",
+      outcome:
+        "O cruzamento de 193 sessões válidas de 58 estudantes no PostHog com 10 entrevistas semiestruturadas presenciais revelou os gargalos reais da abordagem socrática, diferenças de retenção entre a Escola A e a Escola B (2 sedes) e direcionou ajustes concretos de prompt, voz e UX.",
+      metrics: [
+        { label: "Taxa de Conclusão (PostHog)", value: "42% (273 de ~650 sessões)" },
+        { label: "Sessões Válidas", value: "193 sessões / 58 alunos" },
+        { label: "Ruído de Áudio (ASR)", value: "85% das sessões (518 ocorrências)" }
+      ]
+    },
+    blocks: [
+      {
+        type: "text",
+        title: "01. O Problema & Hipótese no PostHog",
+        paragraphs: [
+          "O piloto foi conduzido com estudantes do 8º ano do Ensino Fundamental (Turma Olímpica) da Escola A e da Escola B (2 sedes), avaliando como o Raveno.AI (nome fictício criado para este estudo) se integrava à rotina de estudos e gerava retenção real.",
+          "Ao monitorar os funis e gravações de sessão no PostHog, observei que apenas 42% das sessões chegavam até o final (273 sessões concluídas, das quais 193 válidas entre 58 estudantes), enquanto 58% abandonavam antes da etapa final — com um drop-off acentuado logo após a primeira sessão.",
+          "Além disso, a telemetria revelou 518 ocorrências de erro de transcrição de áudio (ASR) em 232 das 273 sessões (85%). Para investigar as causas por trás desses números, conduzi 10 entrevistas semiestruturadas presenciais (3 meninas e 7 meninos, totalizando ~100 minutos de conversa)."
+        ]
+      },
+      {
+        type: "dataviz",
+        variant: "kpi-strip",
+        kicker: "Escopo do Estudo Misto",
+        title: "Dados Quantitativos (PostHog) + Pesquisa Qualitativa",
+        badge: "Piloto 8º Ano · Turma Olímpica",
+        items: [
+          {
+            value: "42%",
+            countTo: 42,
+            suffix: "%",
+            label: "Taxa de conclusão",
+            note: "273 sessões até o fim (58% saíram antes)",
+            accent: true
+          },
+          {
+            value: "193",
+            countTo: 193,
+            label: "Sessões válidas / 58 alunos",
+            note: "Escola A (103) e Escola B — 2 sedes (90)"
+          },
+          {
+            value: "85%",
+            countTo: 85,
+            suffix: "%",
+            label: "Sessões com ruído de áudio",
+            note: "518 ocorrências de falha de transcrição",
+            accent: true
+          },
+          {
+            value: "50%",
+            countTo: 50,
+            suffix: "%",
+            label: "Relataram corte abrupto",
+            note: "10 entrevistas presenciais (~100 min)"
+          }
+        ]
+      },
+      {
+        type: "text",
+        title: "02. Duração Ideal da Sessão & Comportamento por Disciplina",
+        paragraphs: [
+          "Cruzando duração de sessão no PostHog com aproveitamento, identificamos um ponto ótimo claro entre 6 e 10 minutos (+32% de ganho percebido em 52 sessões). Sessões curtas demais (< 3 min) não davam tempo de desenvolver o diálogo (+15%), e conversas acima de 10 minutos dispersavam o estudante (+22%). Como a média do piloto ficou em 5,8 minutos (123 sessões entre 3 e 6 min), havia espaço claro para reduzir atritos e sustentar a conversa até a faixa ideal.",
+          "Nas entrevistas, ficou evidente que alunos de turma olímpica operam em alta performance e usam Gemini e ChatGPT para resumos e dúvidas rápidas. Em Humanas e Linguagens, o diálogo fluiu melhor (90% estudaram); em Exatas (60%), a falta de apoio visual/algébrico gerou fricção."
+        ]
+      },
+      {
+        type: "dataviz",
+        variant: "subject-bars",
+        kicker: "Engajamento por Disciplina & Faixa de Duração",
+        title: "Adoção por Área e Ponto Ótimo de Sessão (6–10 min)",
+        badge: "Média do piloto: 5,8 min",
+        bars: [
+          { label: "Humanas / Linguagens (% alunos que estudaram)", pct: 90, muted: false },
+          { label: "Exatas — Matemática e Química (% alunos)", pct: 60, muted: true },
+          { label: "Faixa ideal 6–10 min (52 sessões · +32% aproveitamento)", pct: 32, muted: false },
+          { label: "Faixa 3–6 min (123 sessões · +29% aproveitamento)", pct: 29, muted: true },
+          { label: "Faixa > 10 min (14 sessões · +22% — início de dispersão)", pct: 22, muted: true }
+        ],
+        quote: {
+          tag: "Relato de aluno em entrevista",
+          text: "Pedi para solucionar uma equação de estequiometria e ele perguntou tudo, o que era ácido, o que era base, mas não resolveu a equação."
+        }
+      },
+      {
+        type: "text",
+        title: "03. Retenção Semanal: Escola A vs. Escola B (2 sedes)",
+        paragraphs: [
+          "Ao comparar as instituições no PostHog, vimos um contraste entre volume recorrente e uso disperso: a Escola A somou 142 sessões (26 alunos, 103 válidas) e sustentou hábito real ao longo das 4 semanas (118 → 32 → 57 → 44) porque ancorou a plataforma em tarefas pedagógicas concretas e revisão pré-prova.",
+          "Já a Escola B (2 sedes) somou 131 sessões (32 alunos, 90 válidas — sendo 80 sessões / 15 alunos na Sede 1 e 51 sessões / 17 alunos na Sede 2), com pico inicial maior (145 sessões na Semana 1), mas queda contínua (20 → 18 → 14) por uso disperso em mais de 75 tópicos únicos.",
+          "O dado contraintuitivo: quando os alunos da Escola B concluíam a sessão, a eficiência era até maior (+32% no agregado vs. +27% na Escola A). Isso provou que o gargalo da Escola B nunca foi a qualidade da conversa concluída, mas sim a falta de ancoragem de rotina para gerar recorrência."
+        ]
+      },
+      {
+        type: "dataviz",
+        variant: "weekly-chart",
+        kicker: "PostHog · Sessões por Semana",
+        title: "Quem criou hábito vs. quem evaporou",
+        badge: "4 semanas de acompanhamento",
+        labelA: "Escola A (uso ancorado em tarefas)",
+        labelB: "Escola B — 2 sedes (uso disperso)",
+        weeks: [
+          { label: "Sem. 1 (Kickoff)", schoolA: 118, schoolB: 145 },
+          { label: "Sem. 2", schoolA: 32, schoolB: 20 },
+          { label: "Sem. 3", schoolA: 57, schoolB: 18 },
+          { label: "Sem. 4", schoolA: 44, schoolB: 14 }
+        ],
+        insights: [
+          {
+            title: "Escola A",
+            text: "Formou hábito real ao ancorar o Raveno.AI em tarefas pedagógicas concretas e revisão pré-prova.",
+            accent: true
+          },
+          {
+            title: "Escola B (2 sedes)",
+            text: "Mais de 75 tópicos únicos sem contexto de tarefa escolar levaram à queda contínua de frequência."
+          }
+        ]
+      },
+      {
+        type: "text",
+        title: "04. Achados Críticos de Experiência & Arquitetura",
+        paragraphs: [
+          "Além da diferença entre disciplinas e escolas, a análise das gravações de sessão no PostHog combinada aos relatos revelou três pontos de atrito técnico e de UX que explicavam o abandono pós-primeira sessão."
+        ]
+      },
+      {
+        type: "dataviz",
+        variant: "friction-grid",
+        kicker: "Diagnóstico Quali + Gravações",
+        title: "Principais Gargalos Identificados",
+        badge: "Causas do drop-off",
+        columns: 3,
+        cards: [
+          {
+            tag: "50% dos alunos",
+            title: "Encerramento abrupto da conversa",
+            desc: "Metade dos entrevistados relatou que o agente finalizava a conversa sozinho ('Por hoje é isso', 'Tchau') para cumprir o pós-teste, quebrando a fluidez e impedindo o aprofundamento."
+          },
+          {
+            tag: "Contexto de uso",
+            title: "Choque socrático no início do zero",
+            desc: "Estudantes tentando tirar dúvida pontual ou aprender um assunto inédito se frustravam com perguntas em cadeia, enquanto na revisão pré-prova a abordagem gerava valor claro."
+          },
+          {
+            tag: "Bugs & Mecânica",
+            title: "Atritos de voz, timer e XP",
+            desc: "Botão de mutar sem funcionar, timer gerando pressão fora da questão desafio e distorção de XP: alunos migravam para o quiz apenas por perceberem que dava mais pontos que a conversa."
+          }
+        ]
+      },
+      {
+        type: "text",
+        title: "05. Solução: Calibração do Agente & Direcionamento de Produto",
+        paragraphs: [
+          "Com as hipóteses validadas por dados reais, atuei na calibração das diretrizes do agente e estruturei ajustes de UX para resolver os atritos sem perder o propósito pedagógico do método socrático."
+        ]
+      },
+      {
+        type: "dataviz",
+        variant: "solution-matrix",
+        kicker: "Plano de Ação Baseado em Evidências",
+        title: "Do Achado à Decisão de Produto",
+        badge: "4 frentes de evolução",
+        columns: 2,
+        cards: [
+          {
+            tag: "Prompt & Turma Olímpica",
+            title: "Flexibilizar nível de conteúdo e 'Não sei'",
+            desc: "Remover travas que limitavam temas acima do 8º ano padrão e incluir micro-scaffolding com pergunta binária após um 'não sei', reduzindo a carga cognitiva antes de entregar a explicação."
+          },
+          {
+            tag: "Experiência de Voz & Fluxo",
+            title: "Push-to-talk e fim dos cortes bruscos",
+            desc: "Com 85% das sessões afetadas por ruído de áudio (518 ocorrências), priorizamos push-to-talk, tratamento de hesitações/interrupções e remoção do encerramento automático."
+          },
+          {
+            tag: "Disciplinas Exatas",
+            title: "Apoio visual e foco em resolução",
+            desc: "Prever suporte visual/algébrico para exibição de fórmulas e ajustar o prompt em Exatas para guiar a resolução de questões passo a passo."
+          },
+          {
+            tag: "Estratégia & Retenção",
+            title: "Consolidação pré-prova + papel do professor",
+            desc: "Reposicionar o uso para revisão e consolidação de conteúdo, envolvendo o professor como peça central de ativação para evitar uso pulverizado e recalibrar o XP entre conversa e quiz."
+          }
+        ]
+      }
+    ]
   }
 ];
